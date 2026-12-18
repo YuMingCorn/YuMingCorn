@@ -53,7 +53,7 @@
 | [torchnetaug](https://github.com/YuMingCorn/torchnetaug) | 我以純 PyTorch 實作 ICLR 2022 論文的 Network Augmentation。訓練時將基礎模型放進共用權重的較寬網路。推論時只匯出原模型，不增加計算量。本專案在完成 CIFAR-10 與 CIFAR-100 基準實驗後已於 2026-12-13 封存。 | PyTorch、torch.fx | 2026-12-13 |
 | [OpenCV_For_Edge_Device](https://github.com/YuMingCorn/OpenCV_For_Edge_Device) | improc 是不依賴 OpenCV 的 C11 影像處理函式庫，提供色彩轉換、二值化、濾波、形態學、直方圖與幾何轉換。所有函式都採用整數定點運算，可編譯至 x64、arm64、樹莓派、Cortex-M、ESP32 與 AVR。 | C11、CMake | 2026-11-29 |
 | [corn_agent](https://github.com/YuMingCorn/corn_agent) | 這份六堂課的教學示範如何以 Python 實作 AI Agent。課程依序實作模型連線驗證、工具呼叫迴圈、參數驗證與工作區路徑限制、權限檢查、token 預算上下文管理與按需載入的 skill。 | Python、uv、OpenAI 相容 API | 2026-11-29 |
-| [llm-wiki](https://github.com/YuMingCorn/llm-wiki) | 這是讓大型語言模型維護個人 Markdown 知識庫的空白模板。Claude Code 將論文與文章整理為附頁碼出處的互連頁面。獨立的 agent 逐條比對原文。Hook 與 `tools/lint.py` 檢查密鑰洩漏、格式錯誤與壞連結。 | Python、uv、Node.js、Claude Code | 2026-11-26 |
+| [llm-wiki](https://github.com/YuMingCorn/llm-wiki) | 這是讓大型語言模型維護個人 Markdown 知識庫的空白模板。AI Agent 將論文與文章整理為附頁碼出處的互連頁面。獨立的 agent 逐條比對原文。Hook 與 `tools/lint.py` 檢查密鑰洩漏、格式錯誤與壞連結。 | Python、uv、Node.js、Claude Code | 2026-11-26 |
 
 ## 技術筆記
 
