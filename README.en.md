@@ -28,8 +28,8 @@
 
 | Tool | Usage |
 | :--- | :--- |
-| <img src="assets/claude.svg" height="20" align="center" alt="Claude Code logo"> Claude Code | I use Claude Code for daily development. I write and maintain custom subagents and skills that route tasks to Haiku, Sonnet, or Opus by task scope. Claude Code also runs page generation and source verification in [llm-wiki](https://github.com/YuMingCorn/llm-wiki). |
-| <img src="assets/antigravity.png" height="20" align="center" alt="Google Antigravity logo"> Google Antigravity CLI | I use Google Antigravity CLI for code review, verification, and custom skills. I also use it to connect to Google Colab GPUs for training runs. |
+| <img src="assets/antigravity.png" height="20" align="center" alt="Google Antigravity logo"> Google Antigravity CLI | I use Google Antigravity CLI as my primary tool for daily development. I run implementation, code review, verification, and custom skills with it. I also connect to Google Colab GPUs through it for training runs. |
+| <img src="assets/claude.svg" height="20" align="center" alt="Claude Code logo"> Claude Code | I use Claude Code with custom subagents and skills that route tasks to Haiku, Sonnet, or Opus by task scope. Claude Code also runs page generation and source verification in [llm-wiki](https://github.com/YuMingCorn/llm-wiki). |
 
 ## GitHub statistics
 

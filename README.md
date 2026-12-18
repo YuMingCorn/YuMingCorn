@@ -28,8 +28,8 @@
 
 | 工具 | 用途 |
 | :--- | :--- |
-| <img src="assets/claude.svg" height="20" align="center" alt="Claude Code logo"> Claude Code | 我用 Claude Code 處理日常開發工作。我自行撰寫並維護 subagent 與 skill，依任務規模將工作分派給 Haiku、Sonnet 或 Opus。Claude Code 也執行 [llm-wiki](https://github.com/YuMingCorn/llm-wiki) 的文件整理與原文核對。 |
-| <img src="assets/antigravity.png" height="20" align="center" alt="Google Antigravity logo"> Google Antigravity CLI | 我用 Google Antigravity CLI 執行程式碼審查、驗證與自訂 skill。我也用它連線至 Google Colab GPU 執行模型訓練實驗。 |
+| <img src="assets/antigravity.png" height="20" align="center" alt="Google Antigravity logo"> Google Antigravity CLI | Google Antigravity CLI 是我日常開發的主要工具。我用它執行實作、程式碼審查、驗證與自訂 skill。我也用它連線至 Google Colab GPU 執行模型訓練實驗。 |
+| <img src="assets/claude.svg" height="20" align="center" alt="Claude Code logo"> Claude Code | 我用 Claude Code 維護 subagent 與 skill，並依任務規模將工作分派給 Haiku、Sonnet 或 Opus。Claude Code 也執行 [llm-wiki](https://github.com/YuMingCorn/llm-wiki) 的文件整理與原文核對。 |
 
 ## GitHub 統計
 
