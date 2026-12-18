@@ -2,60 +2,66 @@
   <a href="https://github.com/YuMingCorn">繁體中文</a> | <b>English</b>
 </p>
 
-<h1 align="center">Hi 👋, I'm Alan</h1>
-<h3 align="center">A Software Engineer from Taiwan</h3>
+<h1 align="center">Alan</h1>
 
 <p align="center">
-  <a href="https://hackmd.io/@YuMingCorn">Blog (HackMD)</a> ·
-  <a href="#about-me">About</a>
+  I am a software engineer in Taiwan. I build edge image-processing libraries, small deep learning models, and AI agent systems.
 </p>
 
-## About Me
+<p align="center">
+  <a href="https://hackmd.io/@YuMingCorn">HackMD notes</a> ·
+  <a href="#focus-areas">Focus areas</a> ·
+  <a href="#public-repositories">Public repositories</a> ·
+  <a href="#contact">Contact</a>
+</p>
 
-I am a software engineer from Taiwan. I am passionate about deep learning and AI, and I like to understand how things work under the hood. My current focus areas are:
+## Focus areas
 
-- **Computer vision and image processing**: I write basic image-processing algorithms from scratch in C, so they can run on resource-limited edge devices such as the Raspberry Pi. My goal is to turn them into an easy-to-use library that developers can compile straight into their own projects.
-- **Deep learning**: I train and compress small models with PyTorch, and I have deployed models to edge devices with TensorRT, ONNX, and NCNN.
-- **AI agents**: I build features such as tool calling and permission control, and connect them to local or cloud-hosted large language models. I am still learning and growing in this area.
-- **Personal tools and portfolio**: I build small web apps that I actually use every day.
+| Area | Scope | Stack |
+| :--- | :--- | :--- |
+| Edge image processing | I write standalone image-processing routines in C11. Every routine uses integer fixed-point arithmetic so every target platform produces byte-for-byte identical output. | C11, CMake, Raspberry Pi, Cortex-M, ESP32, AVR |
+| Small deep learning models | I train and compress small neural networks in PyTorch. I convert and deploy those models to edge devices with ONNX, TensorRT, and NCNN. | PyTorch, torch.fx, ONNX, TensorRT, NCNN |
+| AI agent systems | I build tool-calling loops, argument validation, workspace path restrictions, permission checks, token-budget context management, and on-demand skills. | Python, uv, OpenAI-compatible APIs |
+| Personal web tools | I build local-first small web applications for daily tracking. | TypeScript, Progressive Web App |
 
-## AI Agent Experience
+## AI agent workflow
 
-| Tool | Experience |
+| Tool | Usage |
 | :--- | :--- |
-| <img src="assets/claude.svg" height="20" align="center" alt="Claude Code logo"> **Claude Code** | My main daily development tool. I write and maintain my own subagents and skills (see [agent_setting](https://github.com/YuMingCorn/agent_setting)) that route each task to a suitable model such as Haiku, Sonnet, or Opus. My [llm-wiki](https://github.com/YuMingCorn/llm-wiki) knowledge base is also built around it. |
-| <img src="assets/antigravity.png" height="20" align="center" alt="Google Antigravity logo"> **Google Antigravity CLI** | I use it as a helper for reviews and code review, and to use GPU resources on Google Colab. |
+| <img src="assets/claude.svg" height="20" align="center" alt="Claude Code logo"> Claude Code | I use Claude Code for daily development. I write and maintain custom subagents and skills that route tasks to Haiku, Sonnet, or Opus by task scope. Claude Code also runs page generation and source verification in [llm-wiki](https://github.com/YuMingCorn/llm-wiki). |
+| <img src="assets/antigravity.png" height="20" align="center" alt="Google Antigravity logo"> Google Antigravity CLI | I use Google Antigravity CLI for code review, verification, and custom skills. I also use it to connect to Google Colab GPUs for training runs. |
 
-## GitHub Stats
+## GitHub statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YuMingCorn&show_icons=true&theme=transparent&hide_border=true" alt="YuMingCorn's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YuMingCorn&layout=compact&theme=transparent&hide_border=true" alt="Most Used Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YuMingCorn&show_icons=true&theme=transparent&hide_border=true" alt="YuMingCorn GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YuMingCorn&layout=compact&theme=transparent&hide_border=true" alt="YuMingCorn top languages" />
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YuMingCorn&theme=github_dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YuMingCorn&theme=default" />
-    <img alt="YuMingCorn's GitHub Contributions" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YuMingCorn&theme=default" />
+    <img alt="YuMingCorn GitHub contributions" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YuMingCorn&theme=default" />
   </picture>
 </p>
 
-## Recently Updated Projects
+## Public repositories
 
-| Project | Description | Tech | Last Updated |
+| Repository | Description | Stack | Last updated |
 | :--- | :--- | :--- | :---: |
-| [torchnetaug](https://github.com/YuMingCorn/torchnetaug) | Network Augmentation (NetAug) in pure PyTorch, which improves the accuracy of small models. Only the small model is exported after training, so the inference cost stays the same. | PyTorch, torch.fx | 2026-11-27 |
-| [agent_setting](https://github.com/YuMingCorn/agent_setting) | My custom subagents and skills for Claude Code. The same settings also generate versions for Codex and Gemini CLI, and one command deploys them. | PowerShell, Claude Code, Codex, Gemini CLI | 2026-11-27 |
-| [llm-wiki](https://github.com/YuMingCorn/llm-wiki) | A template for a personal knowledge base that an LLM maintains. Add papers and articles, and Claude Code organizes them into linked Markdown pages with page-number citations. | Python, uv, Claude Code | 2026-11-26 |
-| [OpenCV_For_Edge_Device](https://github.com/YuMingCorn/OpenCV_For_Edge_Device) | Basic image-processing algorithms written from scratch in C11. All math uses integer fixed-point arithmetic, so the output is byte-for-byte identical on every platform. It compiles for the Raspberry Pi, Cortex-M, and AVR. | C11, CMake | 2026-11-26 |
-| [corn_agent](https://github.com/YuMingCorn/corn_agent) | A step-by-step AI agent tutorial that goes from connecting to a model, to tool calling, to permission control. | Python, uv, OpenAI-compatible API | 2026-11-22 |
+| [torchnetaug](https://github.com/YuMingCorn/torchnetaug) | I implemented Network Augmentation from ICLR 2022 in pure PyTorch. Training runs the base model inside weight-shared wider subnetworks. Export keeps only the base model, so inference cost stays unchanged. I archived the repository on 2026-12-13 after completing CIFAR-10 and CIFAR-100 benchmarks. | PyTorch, torch.fx | 2026-12-13 |
+| [OpenCV_For_Edge_Device](https://github.com/YuMingCorn/OpenCV_For_Edge_Device) | improc is a C11 image-processing library with no OpenCV dependency. It implements color conversion, thresholding, filtering, morphology, histograms, and geometric transforms with integer fixed-point arithmetic. It compiles for x64, arm64, Raspberry Pi, Cortex-M, ESP32, and AVR. | C11, CMake | 2026-11-29 |
+| [corn_agent](https://github.com/YuMingCorn/corn_agent) | This six-lesson tutorial builds an AI agent in Python. Each lesson adds one capability: model connection checks, tool-calling loops, argument validation with workspace path restrictions, permission checks, token-budget context management, and on-demand skills. | Python, uv, OpenAI-compatible APIs | 2026-11-29 |
+| [llm-wiki](https://github.com/YuMingCorn/llm-wiki) | This repository is a blank template for a personal Markdown knowledge base that a large language model maintains. Claude Code organizes papers and articles into cross-linked pages with page-number citations. A separate agent verifies each claim against the source text. Hooks and `tools/lint.py` check for leaked secrets, format errors, and broken links. | Python, uv, Node.js, Claude Code | 2026-11-26 |
 
-## Technical Notes
+## Technical notes
 
-I keep and organize my technical notes on HackMD: [hackmd.io/@YuMingCorn](https://hackmd.io/@YuMingCorn)
+I publish technical notes on HackMD at [hackmd.io/@YuMingCorn](https://hackmd.io/@YuMingCorn).
 
 ## Contact
 
-- GitHub: [YuMingCorn](https://github.com/YuMingCorn)
-- Email: [yumingchang9527@gmail.com](mailto:yumingchang9527@gmail.com)
+| Channel | Link |
+| :--- | :--- |
+| GitHub | [github.com/YuMingCorn](https://github.com/YuMingCorn) |
+| Email | [yumingchang9527@gmail.com](mailto:yumingchang9527@gmail.com) |

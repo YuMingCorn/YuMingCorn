@@ -2,65 +2,66 @@
   <b>繁體中文</b> | <a href="https://github.com/YuMingCorn/YuMingCorn/blob/main/README.en.md">English</a>
 </p>
 
-<h1 align="center">Hi 👋, I'm Alan</h1>
-<h3 align="center">A Software Engineer from Taiwan</h3>
+<h1 align="center">Alan</h1>
 
 <p align="center">
-  <a href="https://hackmd.io/@YuMingCorn">Blog (HackMD)</a> ·
-  <a href="#關於我">About</a>
+  我是台灣的軟體工程師，開發邊緣裝置影像處理函式庫、小型深度學習模型與 AI Agent 系統。
 </p>
 
-## 關於我
+<p align="center">
+  <a href="https://hackmd.io/@YuMingCorn">HackMD 筆記</a> ·
+  <a href="#技術領域">技術領域</a> ·
+  <a href="#公開專案">公開專案</a> ·
+  <a href="#聯絡方式">聯絡方式</a>
+</p>
 
-我是來自台灣的軟體工程師，熱衷於深度學習與 AI，也喜歡從底層弄懂技術背後的原理。目前主要關注以下幾個方向：
+## 技術領域
 
-- **電腦視覺與影像處理**：用 C 語言從零實作基本影像演算法，讓它們能在樹莓派這類資源有限的邊緣裝置上執行。目標是整理成一套好用的函式庫，讓開發者能直接編譯進自己的專案。
-- **深度學習**：用 PyTorch 訓練並壓縮小型模型，也有用 TensorRT、ONNX、NCNN 將模型部署到邊緣裝置的經驗。
-- **AI Agent**：實作工具呼叫、權限控制等功能，並串接本地端或雲端的大型語言模型。這個領域我仍在持續學習與精進。
-- **個人工具與作品集**：開發自己日常真正會用到的小型網頁應用程式。
+| 領域 | 實作範圍 | 工具與介面 |
+| :--- | :--- | :--- |
+| 邊緣影像處理 | 我用 C11 撰寫無外部依賴的影像處理函式庫。所有函式採用整數定點運算，讓各硬體平台的輸出逐位元組一致。 | C11、CMake、樹莓派、Cortex-M、ESP32、AVR |
+| 小型深度學習模型 | 我用 PyTorch 訓練並壓縮小型神經網路，再用 ONNX、TensorRT 與 NCNN 將模型部署至邊緣裝置。 | PyTorch、torch.fx、ONNX、TensorRT、NCNN |
+| AI Agent 系統 | 我實作工具呼叫迴圈、參數驗證、工作區路徑限制、權限檢查、token 預算上下文管理與按需載入的 skill 機制。 | Python、uv、OpenAI 相容 API |
+| 個人網頁工具 | 我開發本機優先的小型網頁應用程式供日常記錄使用。 | TypeScript、Progressive Web App |
 
-## AI Agent 使用經驗
+## AI Agent 工作流程
 
-| 工具 | 使用經驗 |
+| 工具 | 用途 |
 | :--- | :--- |
-| <img src="assets/claude.svg" height="20" align="center" alt="Claude Code logo"> **Claude Code** | 日常開發的主力工具。我自己撰寫並維護 subagents 與 skills（見 [agent_setting](https://github.com/YuMingCorn/agent_setting)），依工作性質把任務分派給 Haiku、Sonnet、Opus 等不同模型；[llm-wiki](https://github.com/YuMingCorn/llm-wiki) 知識庫也是以它為核心運作。 |
-| <img src="assets/antigravity.png" height="20" align="center" alt="Google Antigravity logo"> **Google Antigravity CLI** | 作為審閱與程式碼審查的輔助工具，也透過它運用 Google Colab 的 GPU 資源。 |
+| <img src="assets/claude.svg" height="20" align="center" alt="Claude Code logo"> Claude Code | 我用 Claude Code 處理日常開發工作。我自行撰寫並維護 subagent 與 skill，依任務規模將工作分派給 Haiku、Sonnet 或 Opus。Claude Code 也執行 [llm-wiki](https://github.com/YuMingCorn/llm-wiki) 的文件整理與原文核對。 |
+| <img src="assets/antigravity.png" height="20" align="center" alt="Google Antigravity logo"> Google Antigravity CLI | 我用 Google Antigravity CLI 執行程式碼審查、驗證與自訂 skill。我也用它連線至 Google Colab GPU 執行模型訓練實驗。 |
 
 ## GitHub 統計
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YuMingCorn&show_icons=true&theme=transparent&hide_border=true" alt="YuMingCorn's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YuMingCorn&layout=compact&theme=transparent&hide_border=true" alt="Most Used Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YuMingCorn&show_icons=true&theme=transparent&hide_border=true" alt="YuMingCorn GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YuMingCorn&layout=compact&theme=transparent&hide_border=true" alt="YuMingCorn top languages" />
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YuMingCorn&theme=github_dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YuMingCorn&theme=default" />
-    <img alt="YuMingCorn's GitHub Contributions" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YuMingCorn&theme=default" />
+    <img alt="YuMingCorn GitHub contributions" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YuMingCorn&theme=default" />
   </picture>
 </p>
 
-## 最近更新專案
+## 公開專案
 
-| 專案 | 說明 | 技術 | 最後更新 |
+| 專案 | 實作內容 | 技術棧 | 最後更新 |
 | :--- | :--- | :--- | :---: |
-| [torchnetaug](https://github.com/YuMingCorn/torchnetaug) | 以純 PyTorch 實作 Network Augmentation（NetAug），提升小型模型的準確率。訓練完成後只匯出小模型，推論成本完全不變。 | PyTorch、torch.fx | 2026-11-27 |
-| [agent_setting](https://github.com/YuMingCorn/agent_setting) | 我的 Claude Code 自訂 subagents 與 skills。同一份設定會自動產生 Codex 與 Gemini CLI 的版本，一行指令即可部署。 | PowerShell、Claude Code、Codex、Gemini CLI | 2026-11-27 |
-| [llm-wiki](https://github.com/YuMingCorn/llm-wiki) | 由 LLM 維護的個人知識庫模板。放入論文與文章後，Claude Code 會將內容整理成互相連結、標註頁碼出處的 Markdown 頁面。 | Python、uv、Claude Code | 2026-11-26 |
-| [OpenCV_For_Edge_Device](https://github.com/YuMingCorn/OpenCV_For_Edge_Device) | 以 C11 從零實作基本影像處理演算法。全部採用整數定點運算，各平台的輸出逐 byte 一致，可編譯到樹莓派、Cortex-M 與 AVR。 | C11、CMake | 2026-11-26 |
-| [corn_agent](https://github.com/YuMingCorn/corn_agent) | 循序漸進的 AI Agent 教學，從連接模型、工具呼叫，一路實作到權限控制。 | Python、uv、OpenAI 相容 API | 2026-11-22 |
+| [torchnetaug](https://github.com/YuMingCorn/torchnetaug) | 我以純 PyTorch 實作 ICLR 2022 論文的 Network Augmentation。訓練時將基礎模型放進共用權重的較寬網路。推論時只匯出原模型，不增加計算量。本專案在完成 CIFAR-10 與 CIFAR-100 基準實驗後已於 2026-12-13 封存。 | PyTorch、torch.fx | 2026-12-13 |
+| [OpenCV_For_Edge_Device](https://github.com/YuMingCorn/OpenCV_For_Edge_Device) | improc 是不依賴 OpenCV 的 C11 影像處理函式庫，提供色彩轉換、二值化、濾波、形態學、直方圖與幾何轉換。所有函式都採用整數定點運算，可編譯至 x64、arm64、樹莓派、Cortex-M、ESP32 與 AVR。 | C11、CMake | 2026-11-29 |
+| [corn_agent](https://github.com/YuMingCorn/corn_agent) | 這份六堂課的教學示範如何以 Python 實作 AI Agent。課程依序實作模型連線驗證、工具呼叫迴圈、參數驗證與工作區路徑限制、權限檢查、token 預算上下文管理與按需載入的 skill。 | Python、uv、OpenAI 相容 API | 2026-11-29 |
+| [llm-wiki](https://github.com/YuMingCorn/llm-wiki) | 這是讓大型語言模型維護個人 Markdown 知識庫的空白模板。Claude Code 將論文與文章整理為附頁碼出處的互連頁面。獨立的 agent 逐條比對原文。Hook 與 `tools/lint.py` 檢查密鑰洩漏、格式錯誤與壞連結。 | Python、uv、Node.js、Claude Code | 2026-11-26 |
 
 ## 技術筆記
 
-我在 HackMD 上記錄並整理各類技術筆記，歡迎參考：[hackmd.io/@YuMingCorn](https://hackmd.io/@YuMingCorn)
+我將技術筆記整理在 HackMD 的 [hackmd.io/@YuMingCorn](https://hackmd.io/@YuMingCorn)。
 
 ## 聯絡方式
 
-- GitHub：[YuMingCorn](https://github.com/YuMingCorn)
-- Email：[yumingchang9527@gmail.com](mailto:yumingchang9527@gmail.com)
-
-<!---
-YuMingCorn/YuMingCorn is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+| 管道 | 位址 |
+| :--- | :--- |
+| GitHub | [github.com/YuMingCorn](https://github.com/YuMingCorn) |
+| Email | [yumingchang9527@gmail.com](mailto:yumingchang9527@gmail.com) |
