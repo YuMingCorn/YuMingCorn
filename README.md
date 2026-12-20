@@ -10,26 +10,27 @@
 
 <p align="center">
   <a href="https://hackmd.io/@YuMingCorn">HackMD 筆記</a> ·
+  <a href="#近期工作">近期工作</a> ·
   <a href="#技術領域">技術領域</a> ·
   <a href="#公開專案">公開專案</a> ·
   <a href="#聯絡方式">聯絡方式</a>
 </p>
 
+## 近期工作
+
+我在 2026 年 12 月主要開發與重構這三個公開專案：
+
+- 開發本機終端機代理 [penna](https://github.com/YuMingCorn/penna)。它支援全螢幕終端介面、`-p` 管線單次執行、`penna acp` 編輯器協定與 Python SDK `query()`，並以 `penna trace` 記錄、重播與匯出執行軌跡。
+- 維護跨 CLI 的 subagent 與 skill 封裝包 [CornStack](https://github.com/YuMingCorn/CornStack)。專案包含 7 個 subagent 與 16 個 skill，由 `build.ps1` 編譯為 Google Antigravity CLI、Claude Code 與 Codex 的安裝包。
+- 重構 [llm-wiki](https://github.com/YuMingCorn/llm-wiki) 為以閱讀理解為主的本機知識庫模板。新版透過 `.agents/skills/` 提供來源匯入、對話複習與 SM-2 間隔複習，並以 BM25 搭配圖譜走訪檢索筆記。
+
 ## 技術領域
 
 | 領域 | 實作範圍 | 工具與介面 |
 | :--- | :--- | :--- |
-| 邊緣影像處理 | 我用 C11 撰寫無外部依賴的影像處理函式庫。所有函式採用整數定點運算，讓各硬體平台的輸出逐位元組一致。 | C11、CMake、樹莓派、Cortex-M、ESP32、AVR |
-| 小型深度學習模型 | 我用 PyTorch 訓練並壓縮小型神經網路，再用 ONNX、TensorRT 與 NCNN 將模型部署至邊緣裝置。 | PyTorch、torch.fx、ONNX、TensorRT、NCNN |
-| AI Agent 系統 | 我實作工具呼叫迴圈、參數驗證、工作區路徑限制、權限檢查、token 預算上下文管理與按需載入的 skill 機制。 | Python、uv、OpenAI 相容 API |
-| 個人網頁工具 | 我開發本機優先的小型網頁應用程式供日常記錄使用。 | TypeScript、Progressive Web App |
-
-## AI Agent 工作流程
-
-| 工具 | 用途 |
-| :--- | :--- |
-| <img src="assets/antigravity.png" height="20" align="center" alt="Google Antigravity logo"> Google Antigravity CLI | Google Antigravity CLI 是我日常開發的主要工具。我用它執行實作、程式碼審查、驗證與自訂 skill。我也用它連線至 Google Colab GPU 執行模型訓練實驗。 |
-| <img src="assets/claude.svg" height="20" align="center" alt="Claude Code logo"> Claude Code | 我用 Claude Code 維護 subagent 與 skill，並依任務規模將工作分派給 Haiku、Sonnet 或 Opus。Claude Code 也執行 [llm-wiki](https://github.com/YuMingCorn/llm-wiki) 的文件整理與原文核對。 |
+| 邊緣影像處理 | 我以 C11 撰寫無外部依賴的影像處理演算法。所有運算採用整數定點實作，確保不同硬體架構的輸出逐位元組一致。 | C11、CMake、樹莓派、Cortex-M、ESP32、AVR |
+| 小型深度學習模型 | 我以 PyTorch 訓練小型視覺模型，再透過 ONNX、TensorRT 與 NCNN 轉換並部署至邊緣裝置。 | PyTorch、torch.fx、ONNX、TensorRT、NCNN |
+| AI Agent 系統 | 我以 Python 開發可連線本機與雲端模型的終端機代理。實作包含權限控制、執行軌跡重播與跨 CLI 的 skill 工作流程。 | Python、uv、OpenAI 相容 API、Anthropic、Gemini、ACP |
 
 ## GitHub 統計
 
@@ -50,10 +51,12 @@
 
 | 專案 | 實作內容 | 技術棧 | 最後更新 |
 | :--- | :--- | :--- | :---: |
+| [penna](https://github.com/YuMingCorn/penna) | penna 是用於程式碼與資料分析的本機終端機代理。它支援全螢幕終端介面、`-p` 管線單次執行、`penna acp` 編輯器協定、Python SDK 與執行軌跡重播。連線對象包含本機 OpenAI 相容伺服器，以及 Anthropic、Gemini 與 OpenAI Codex 原生 API。 | Python、uv、Rich、prompt_toolkit | 2026-12-21 |
+| [CornStack](https://github.com/YuMingCorn/CornStack) | CornStack 封裝 7 個 subagent 與 16 個 skill，供 Google Antigravity CLI、Claude Code 與 Codex 使用。內容分為 Mode、Playbooks、Skills 與 Principles 四層，涵蓋測試驗證、架構審查、圖表產生、領域詞彙整理與效能最佳化。 | Markdown、Python、PowerShell | 2026-12-21 |
+| [llm-wiki](https://github.com/YuMingCorn/llm-wiki) | llm-wiki 是以閱讀理解為主的本機知識庫空白模板。`.agents/skills/` 產出閱讀導讀與附出處的 Markdown 頁面，並提供 SM-2 間隔複習。檢索採用 BM25 與圖譜走訪，結構與連結由 `tools/lint.py` 檢查。 | Python、uv、Markdown | 2026-12-20 |
 | [torchnetaug](https://github.com/YuMingCorn/torchnetaug) | 我以純 PyTorch 實作 ICLR 2022 論文的 Network Augmentation。訓練時將基礎模型放進共用權重的較寬網路。推論時只匯出原模型，不增加計算量。本專案在完成 CIFAR-10 與 CIFAR-100 基準實驗後已於 2026-12-13 封存。 | PyTorch、torch.fx | 2026-12-13 |
 | [OpenCV_For_Edge_Device](https://github.com/YuMingCorn/OpenCV_For_Edge_Device) | improc 是不依賴 OpenCV 的 C11 影像處理函式庫，提供色彩轉換、二值化、濾波、形態學、直方圖與幾何轉換。所有函式都採用整數定點運算，可編譯至 x64、arm64、樹莓派、Cortex-M、ESP32 與 AVR。 | C11、CMake | 2026-11-29 |
 | [corn_agent](https://github.com/YuMingCorn/corn_agent) | 這份六堂課的教學示範如何以 Python 實作 AI Agent。課程依序實作模型連線驗證、工具呼叫迴圈、參數驗證與工作區路徑限制、權限檢查、token 預算上下文管理與按需載入的 skill。 | Python、uv、OpenAI 相容 API | 2026-11-29 |
-| [llm-wiki](https://github.com/YuMingCorn/llm-wiki) | 這是讓大型語言模型維護個人 Markdown 知識庫的空白模板。AI Agent 將論文與文章整理為附頁碼出處的互連頁面。獨立的 agent 逐條比對原文。Hook 與 `tools/lint.py` 檢查密鑰洩漏、格式錯誤與壞連結。 | Python、uv、Node.js、Claude Code | 2026-11-26 |
 
 ## 技術筆記
 
