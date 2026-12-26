@@ -5,7 +5,7 @@
 <h1 align="center">Alan</h1>
 
 <p align="center">
-  I am a software engineer in Taiwan. I build edge image-processing libraries, small deep learning models, and AI agent systems.
+  I am a software engineer in Taiwan. I build AI agent systems, small deep learning models, and edge image-processing libraries.
 </p>
 
 <p align="center">
@@ -18,19 +18,19 @@
 
 ## Recent work
 
-In December 2026, I focused on three public repositories:
+In December 2026, I focused on three public repositories, ordered by latest push:
 
-- I build [penna](https://github.com/YuMingCorn/penna), a local terminal agent for coding and data analysis. It runs in a fullscreen terminal UI, over `-p` Unix pipes, through `penna acp`, or via the Python SDK `query()`. The `penna trace` command records, replays, and exports execution traces.
-- I maintain [CornStack](https://github.com/YuMingCorn/CornStack), a package of 7 subagents and 16 skills. The `build.ps1` script compiles the sources into bundles for Google Antigravity CLI, Claude Code, and Codex.
-- I refactored [llm-wiki](https://github.com/YuMingCorn/llm-wiki) into a local knowledge base template focused on reading. Workflows in `.agents/skills/` handle source ingestion, conversational study, SM-2 spaced repetition, and BM25 plus graph search.
+- I build [penna](https://github.com/YuMingCorn/penna) (`v0.11.0`), a local terminal agent for coding and data analysis. It runs in a fullscreen terminal UI, a local browser UI (`penna web`), `-p` Unix pipes, `penna acp`, and the Python SDK `query()`. Recent releases add `--ssh` remote workspaces, standalone installers, a `benchmarks/` suite, and `penna trace` execution replay.
+- I maintain [CornStack](https://github.com/YuMingCorn/CornStack) (`v0.3.1`), a package of 7 subagents and 21 skills. The `build.ps1` script compiles sources into bundles for Antigravity CLI, Claude Code, and Codex, and `check.ps1` validates the output. Recent updates add `/doc-write`, `/triage`, `/drill-with-docs`, and `/harness-audit`.
+- I refactored [llm-wiki](https://github.com/YuMingCorn/llm-wiki) into a blank template for a local knowledge base focused on reading. Workflows in `.agents/skills/` handle source ingestion, conversational study, and SM-2 spaced repetition. Search combines BM25 with graph traversal.
 
 ## Focus areas
 
 | Area | Scope | Stack |
 | :--- | :--- | :--- |
-| Edge image processing | I write standalone C11 image-processing routines with integer fixed-point arithmetic. Every target architecture produces byte-for-byte identical output. | C11, CMake, Raspberry Pi, Cortex-M, ESP32, AVR |
+| AI agent systems | I build local terminal and browser agents in Python for local and cloud models. Work covers permission control, remote SSH workspaces, execution trace replay, and cross-CLI skill workflows. | Python, uv, Starlette, React, OpenAI-compatible APIs, Anthropic, Gemini, ACP |
 | Small deep learning models | I train small vision models in PyTorch, then convert and deploy them to edge devices with ONNX, TensorRT, and NCNN. | PyTorch, torch.fx, ONNX, TensorRT, NCNN |
-| AI agent systems | I build local terminal agents in Python for local and cloud models. Work focuses on permission control, execution trace replay, and cross-CLI skill workflows. | Python, uv, OpenAI-compatible APIs, Anthropic, Gemini, ACP |
+| Edge image processing | I write standalone C11 image-processing routines with integer fixed-point arithmetic. Every target architecture produces byte-for-byte identical output. | C11, CMake, Raspberry Pi, Cortex-M, ESP32, AVR |
 
 ## GitHub statistics
 
@@ -49,13 +49,15 @@ In December 2026, I focused on three public repositories:
 
 ## Public repositories
 
+This table sorts public repositories by latest GitHub push date:
+
 | Repository | Description | Stack | Last updated |
 | :--- | :--- | :--- | :---: |
-| [penna](https://github.com/YuMingCorn/penna) | penna is a local terminal agent for coding and data analysis. It supports a fullscreen terminal UI, `-p` single-shot pipes, `penna acp`, a Python SDK, and execution trace replay. Supported backends include local OpenAI-compatible servers and native Anthropic, Gemini, and OpenAI Codex APIs. | Python, uv, Rich, prompt_toolkit | 2026-12-21 |
-| [CornStack](https://github.com/YuMingCorn/CornStack) | CornStack packages 7 subagents and 16 skills for Google Antigravity CLI, Claude Code, and Codex. Skills sit in four layers: Mode, Playbooks, Skills, and Principles. They cover verification, architecture audits, diagram generation, domain lexicons, and optimization. | Markdown, Python, PowerShell | 2026-12-21 |
-| [llm-wiki](https://github.com/YuMingCorn/llm-wiki) | llm-wiki is a blank template for a local knowledge base focused on reading. Workflows in `.agents/skills/` generate reading guides, cited Markdown pages, and SM-2 spaced repetition sessions. Search combines BM25 with graph traversal, and `tools/lint.py` checks structure and links. | Python, uv, Markdown | 2026-12-20 |
-| [torchnetaug](https://github.com/YuMingCorn/torchnetaug) | I implemented Network Augmentation from ICLR 2022 in pure PyTorch. Training runs the base model inside weight-shared wider subnetworks. Export keeps only the base model, so inference cost stays unchanged. I archived the repository on 2026-12-13 after completing CIFAR-10 and CIFAR-100 benchmarks. | PyTorch, torch.fx | 2026-12-13 |
-| [OpenCV_For_Edge_Device](https://github.com/YuMingCorn/OpenCV_For_Edge_Device) | improc is a C11 image-processing library with no OpenCV dependency. It implements color conversion, thresholding, filtering, morphology, histograms, and geometric transforms with integer fixed-point arithmetic. Target platforms include x64, arm64, Raspberry Pi, Cortex-M, ESP32, and AVR. | C11, CMake | 2026-11-29 |
+| [penna](https://github.com/YuMingCorn/penna) | `penna` (`v0.11.0`) is a local terminal agent for coding and data analysis. It supports a fullscreen terminal UI, a local browser UI (`penna web`), `-p` single-shot pipes, `penna acp`, `--ssh` remote workspaces, a Python SDK, and execution trace replay. Supported backends include local OpenAI-compatible servers and native Anthropic, Gemini, and OpenAI Codex APIs. | Python, uv, Rich, prompt_toolkit, Starlette, React | 2026-12-26 |
+| [CornStack](https://github.com/YuMingCorn/CornStack) | `CornStack` (`v0.3.1`) packages 7 subagents and 21 skills for Antigravity CLI, Claude Code, and Codex. Skills sit in four layers: Mode, Playbooks, Skills, and Principles. They cover verification, architecture audits, technical writing, triage, diagram generation, domain lexicons, concept drilling, and optimization. | Markdown, Python, PowerShell | 2026-12-23 |
+| [llm-wiki](https://github.com/YuMingCorn/llm-wiki) | `llm-wiki` is a blank template for a local knowledge base focused on reading. Workflows in `.agents/skills/` generate reading guides, cited Markdown pages, conversational study, and SM-2 spaced repetition sessions. Search combines BM25 with graph traversal, and `tools/lint.py` checks structure, links, and prose quality. | Python, uv, Markdown | 2026-12-20 |
+| [torchnetaug](https://github.com/YuMingCorn/torchnetaug) | I implemented Network Augmentation from ICLR 2022 in pure PyTorch. Training runs the base model inside weight-shared wider subnetworks. Export keeps only the base model, so inference cost stays unchanged. Research concluded on 2026-12-13 after the CIFAR-10 and CIFAR-100 benchmarks. | PyTorch, torch.fx | 2026-12-13 |
+| [OpenCV_For_Edge_Device](https://github.com/YuMingCorn/OpenCV_For_Edge_Device) | `improc` is a C11 image-processing library with no OpenCV dependency. It implements color conversion, thresholding, filtering, morphology, histograms, and geometric transforms with integer fixed-point arithmetic. Target platforms include x64, arm64, Raspberry Pi, Cortex-M, ESP32, and AVR. | C11, CMake | 2026-11-29 |
 | [corn_agent](https://github.com/YuMingCorn/corn_agent) | This six-lesson tutorial builds an AI agent in Python. Each lesson adds one capability: model connection checks, tool-calling loops, argument validation with workspace path restrictions, permission checks, token-budget context management, and on-demand skills. | Python, uv, OpenAI-compatible APIs | 2026-11-29 |
 
 ## Technical notes
